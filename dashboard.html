@@ -1,0 +1,102 @@
+      <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Sistemas Operativos</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+
+        <h2> Menú</h2>
+
+        <button onclick="mostrarSeccion('inicio')">Inicio</button>
+
+        <button onclick="mostrarSeccion('introduccion')">
+            Introducción
+        </button>
+
+        <button onclick="mostrarSeccion('funciones')">
+            Funciones
+        </button>
+
+        <button onclick="mostrarSeccion('evolucion')">
+            Evolución
+        </button>
+
+        <button onclick="mostrarSeccion('clasificacion')">
+            Clasificación
+        </button>
+
+        <button onclick="mostrarSeccion('nucleo')">
+            Núcleo
+        </button>
+
+        <button onclick="mostrarSeccion('seguridad')">
+            Seguridad
+        </button>
+
+    </div>
+
+    <div class="contenido">
+
+        <section id="inicio" class="seccion">
+            <h1>Bienvenido</h1>
+            <p id="usuario"></p>
+        </section>
+
+        <section id="introduccion" class="seccion" style="display:none;">
+            <h1>Introducción a los Sistemas Operativos</h1>
+            <p>
+                Un sistema operativo es el software encargado
+                de administrar los recursos del sistema.
+            </p>
+        </section>
+
+        <section id="funciones" class="seccion" style="display:none;">
+            <h1>Funciones</h1>
+            <p>
+                Gestiona memoria, procesos,
+                archivos y dispositivos.
+            </p>
+        </section>
+
+        <section id="evolucion" class="seccion" style="display:none;">
+            <h1>Evolución Histórica</h1>
+            <p>
+                Los sistemas operativos han evolucionado desde
+                sistemas por lotes hasta sistemas modernos.
+            </p>
+        </section>
+
+        <section id="clasificacion" class="seccion" style="display:none;">
+            <h1>Clasificación</h1>
+            <p>
+                Monousuario, multiusuario,
+                multitarea y tiempo real.
+            </p>
+        </section>
+
+        <section id="nucleo" class="seccion" style="display:none;">
+            <h1>Núcleo</h1>
+            <p>
+                Es la parte central del sistema operativo.
+            </p>
+        </section>
+
+        <section id="seguridad" class="seccion" style="display:none;">
+            <h1>Protección y Seguridad</h1>
+            <p>
+                Protege la información y controla accesos.
+            </p>
+        </section>
+
+    </div>
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
